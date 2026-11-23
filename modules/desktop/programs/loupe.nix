@@ -4,6 +4,6 @@
 }:
 {
   environment.systemPackages = [
-    pkgs.swayimg
+    pkgs.loupe
   ];
 }

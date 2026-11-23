@@ -14,13 +14,13 @@
     ./kdeconnect.nix
     ./keepassxc.nix
     ./localsend.nix
+    ./loupe.nix
     ./mpv.nix
     ./nix-ld.nix
     ./obs-studio.nix
     ./onlyoffice.nix
     ./qbittorrent.nix
     ./resources.nix
-    ./swayimg.nix
     ./telegram.nix
     ./typst.nix
     ./wine.nix
