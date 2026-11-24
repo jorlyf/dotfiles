@@ -22,6 +22,7 @@
     ./qbittorrent.nix
     ./resources.nix
     ./telegram.nix
+    ./tigervnc.nix
     ./typst.nix
     ./wine.nix
   ];
