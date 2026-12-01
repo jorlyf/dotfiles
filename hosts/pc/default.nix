@@ -41,7 +41,7 @@
   '';
 
   games = {
-    minecraft.enable = true;
+    # minecraft.enable = true;
   };
 
   programs.obs-studio = {
