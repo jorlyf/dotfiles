@@ -35,6 +35,7 @@
       nvidiaSettings = false;
       package = config.boot.kernelPackages.nvidiaPackages.stable;
     };
+    nvidia-container-toolkit.enable = true;
   };
 
   services.xserver.videoDrivers = [ "nvidia" ];
