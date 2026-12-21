@@ -60,6 +60,22 @@
         "type": "github"
       }
     },
+    "drafftink": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797764095,
+        "narHash": "sha256-P1Zx5fC6P69T2moAW2XczVtCVkXDLIKy9ILWeLM9tOA=",
+        "owner": "PatWie",
+        "repo": "drafft-ink",
+        "rev": "b90a08923ef595b872350bee89872a2bbde98ef0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "PatWie",
+        "repo": "drafft-ink",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -160,6 +176,7 @@
         "agenix": "agenix",
         "catppuccin": "catppuccin",
         "disko": "disko",
+        "drafftink": "drafftink",
         "impermanence": "impermanence",
         "nixpkgs": "nixpkgs",
         "prismlauncher-cracked": "prismlauncher-cracked",

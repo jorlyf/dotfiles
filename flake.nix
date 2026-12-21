@@ -31,6 +31,10 @@
       url = "github:lgse/strata";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    drafftink = {
+      url = "github:PatWie/drafft-ink";
+      flake = false;
+    };
   };
 
   outputs =
@@ -43,6 +47,7 @@
       prismlauncher-cracked,
       agenix,
       strata,
+      drafftink,
       ...
     }:
     {
