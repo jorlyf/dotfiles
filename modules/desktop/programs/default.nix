@@ -25,6 +25,7 @@
     ./telegram.nix
     ./tigervnc.nix
     ./typst.nix
+    ./weasis.nix
     ./wine.nix
   ];
 }
