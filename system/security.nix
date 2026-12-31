@@ -19,9 +19,6 @@
     };
   };
 
-  environment.etc."xdg/autostart/org.keepassxc.KeePassXC.desktop".source =
-    "${pkgs.keepassxc}/share/applications/org.keepassxc.KeePassXC.desktop";
-
   age.identityPaths = [
     "/persistent/etc/ssh/ssh_host_ed25519_key"
   ];
