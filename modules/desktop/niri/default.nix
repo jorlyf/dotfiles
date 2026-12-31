@@ -10,7 +10,9 @@
     inputs.catppuccin.nixosModules.catppuccin
     ./ashell
     ./fuzzel
+    ./hyprlock
     ./mako
+    ./regreet
   ];
 
   options = {
@@ -26,35 +28,28 @@
       enable = true;
       useNautilus = false;
     };
-    services.greetd = {
-      enable = true;
-      settings = {
-        default_session = {
-          command = "${config.programs.niri.package}/bin/niri-session";
-          user = "jorlyf";
-        };
-      };
+
+    environment = {
+      sessionVariables.NIRI_CONFIG = "/etc/niri/config.kdl";
+      etc."niri/config.kdl".text = ''
+        ${config.niri-config-append-lines}
+
+        ${builtins.readFile ./config.kdl}
+      '';
+
+      systemPackages = [
+        pkgs.brightnessctl
+        pkgs.catppuccin-cursors.frappeLavender
+        pkgs.cliphist
+        pkgs.libnotify
+        pkgs.playerctl
+        pkgs.swayidle
+        pkgs.wl-clipboard
+        pkgs.xdg-desktop-portal-gnome
+        pkgs.xdg-desktop-portal-gtk
+        pkgs.xwayland-satellite
+      ];
     };
-    environment.sessionVariables.NIRI_CONFIG = "/etc/niri/config.kdl";
-    environment.etc."niri/config.kdl".text = ''
-      ${config.niri-config-append-lines}
-
-      ${builtins.readFile ./config.kdl}
-    '';
-
-    environment.systemPackages = [
-      pkgs.brightnessctl
-      pkgs.catppuccin-cursors.frappeLavender
-      pkgs.cliphist
-      pkgs.libnotify
-      pkgs.playerctl
-      pkgs.swayidle
-      pkgs.swaylock
-      pkgs.wl-clipboard
-      pkgs.xdg-desktop-portal-gnome
-      pkgs.xdg-desktop-portal-gtk
-      pkgs.xwayland-satellite
-    ];
 
     catppuccin = {
       autoEnable = true;

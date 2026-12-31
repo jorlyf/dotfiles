@@ -1,31 +1,34 @@
 spawn-sh-at-startup "keepassxc --minimized ~/persistent/sync/passwords.kdbx"
+
 spawn-sh-at-startup "wl-paste --watch cliphist store"
 
-// Черное окно уведомлений mako при записи экрана.
+spawn-at-startup "swayidle" "-w" \
+  "timeout" "300" "hyprlock --config /etc/xdg/hypr/hyprlock.conf" \
+  "before-sleep" "hyprlock --config /etc/xdg/hypr/hyprlock.conf" \
+  "lock" "hyprlock --config /etc/xdg/hypr/hyprlock.conf"
+
+
 layer-rule {
   match namespace="^notifications$"
   block-out-from "screencast"
 }
 
-// Черное окно KeePassXC при записи экрана.
 window-rule {
   match app-id="^org\\.keepassxc\\.KeePassXC$"
   block-out-from "screencast"
+  open-maximized true
 }
 
-// Открывать Firefox на весь экран.
 window-rule {
   match app-id="^firefox$"
   open-maximized true
 }
 
-// Открывать Picture-in-Picture окно Firefox в плавающем режиме.
 window-rule {
   match app-id="^firefox$" title="^Picture-in-Picture$"
   open-floating true
 }
 
-// Открывать Zed на весь экран.
 window-rule {
   match app-id="^dev.zed.Zed$"
   open-maximized true
@@ -134,8 +137,9 @@ binds {
 
   Mod+E     hotkey-overlay-title="Открыть файловый менеджер"      { spawn "strata"; }
   Mod+T     hotkey-overlay-title="Открыть терминал"               { spawn "alacritty"; }
+  Mod+B     hotkey-overlay-title="Открыть браузер"                { spawn "firefox"; }
   Mod+Space hotkey-overlay-title="Открыть менеджер приложений"    { spawn "fuzzel"; }
-  Mod+L     hotkey-overlay-title="Заблокировать экран"            { spawn "swaylock"; }
+  Mod+L     hotkey-overlay-title="Заблокировать экран"            { spawn "hyprlock" "--config" "/etc/xdg/hypr/hyprlock.conf"; }
   Mod+P     hotkey-overlay-title="Отключить мониторы"             { power-off-monitors; }
 
   Mod+V { spawn-sh "cliphist list | fuzzel --dmenu | cliphist decode | wl-copy"; }

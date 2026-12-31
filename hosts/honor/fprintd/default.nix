@@ -18,10 +18,4 @@ in
 
     udev.packages = [ goodix5f10 ];
   };
-
-  security.pam.services = {
-    login.fprintAuth = true;
-    sudo.fprintAuth = true;
-    greetd.fprintAuth = true;
-  };
 }

@@ -12,9 +12,14 @@
       enable = true;
     };
 
+    sudo.extraConfig = ''
+      Defaults lecture=never
+    '';
+
     pam = {
       services = {
-        login.enableGnomeKeyring = lib.mkForce false;
+        greetd.fprintAuth = false;
+        login.fprintAuth = false;
         polkit-1.fprintAuth = true;
       };
     };
@@ -28,8 +33,4 @@
     inputs.agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
     pkgs.polkit_gnome
   ];
-
-  security.sudo.extraConfig = ''
-    Defaults lecture=never
-  '';
 }
