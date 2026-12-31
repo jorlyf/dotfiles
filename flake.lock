@@ -60,19 +60,19 @@
         "type": "github"
       }
     },
-    "drafftink": {
+    "goodix-driver": {
       "flake": false,
       "locked": {
-        "lastModified": 1797764095,
-        "narHash": "sha256-P1Zx5fC6P69T2moAW2XczVtCVkXDLIKy9ILWeLM9tOA=",
-        "owner": "PatWie",
-        "repo": "drafft-ink",
-        "rev": "b90a08923ef595b872350bee89872a2bbde98ef0",
+        "lastModified": 1791294837,
+        "narHash": "sha256-MNtx76KDVAVvthzTD3Au4KLyc3p+wfc1wNzMJxPD5+k=",
+        "owner": "jorlyf",
+        "repo": "goodix-5f10-linux-driver",
+        "rev": "ae21273000a5fdd2e35b5f5e2c60f815e10a8d9f",
         "type": "github"
       },
       "original": {
-        "owner": "PatWie",
-        "repo": "drafft-ink",
+        "owner": "jorlyf",
+        "repo": "goodix-5f10-linux-driver",
         "type": "github"
       }
     },
@@ -176,7 +176,7 @@
         "agenix": "agenix",
         "catppuccin": "catppuccin",
         "disko": "disko",
-        "drafftink": "drafftink",
+        "goodix-driver": "goodix-driver",
         "impermanence": "impermanence",
         "nixpkgs": "nixpkgs",
         "prismlauncher-cracked": "prismlauncher-cracked",

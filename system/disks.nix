@@ -11,6 +11,7 @@
     directories = [
       "/etc/NetworkManager/system-connections"
       "/var/lib/bluetooth"
+      "/var/lib/fprint"
       "/var/lib/nixos"
       "/var/lib/systemd/backlight"
       "/var/log"

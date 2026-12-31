@@ -15,6 +15,7 @@
     pam = {
       services = {
         login.enableGnomeKeyring = lib.mkForce false;
+        polkit-1.fprintAuth = true;
       };
     };
   };
@@ -25,6 +26,7 @@
 
   environment.systemPackages = [
     inputs.agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
+    pkgs.polkit_gnome
   ];
 
   security.sudo.extraConfig = ''

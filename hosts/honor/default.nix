@@ -13,6 +13,7 @@
     "${flake.outPath}/modules/homix.nix"
     "${flake.outPath}/modules/mvsdk.nix"
     "${flake.outPath}/system"
+    ./fprintd
     ./filesystem.nix
     ./hardware.nix
     ./powersave.nix

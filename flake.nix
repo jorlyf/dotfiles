@@ -31,8 +31,8 @@
       url = "github:lgse/strata";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    drafftink = {
-      url = "github:PatWie/drafft-ink";
+    goodix-driver = {
+      url = "github:jorlyf/goodix-5f10-linux-driver";
       flake = false;
     };
   };
@@ -47,7 +47,7 @@
       prismlauncher-cracked,
       agenix,
       strata,
-      drafftink,
+      goodix-driver,
       ...
     }:
     {
