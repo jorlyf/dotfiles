@@ -45,8 +45,6 @@
         pkgs.playerctl
         pkgs.swayidle
         pkgs.wl-clipboard
-        pkgs.xdg-desktop-portal-gnome
-        pkgs.xdg-desktop-portal-gtk
         pkgs.xwayland-satellite
       ];
     };
@@ -58,22 +56,13 @@
       accent = "lavender";
     };
 
-    xdg = {
-      portal = {
-        enable = true;
-        xdgOpenUsePortal = true;
-        extraPortals = [
-          pkgs.xdg-desktop-portal-gtk
-          pkgs.xdg-desktop-portal-gnome
-        ];
-        config = {
-          common = {
-            "default" = [ "gtk" ];
-          };
-        };
-      };
-      mime = {
-        enable = true;
+    dg.portal = {
+      enable = true;
+      extraPortals = [
+        pkgs.xdg-desktop-portal-generic
+      ];
+      config.niri = {
+        "org.freedesktop.impl.portal.RemoteDesktop" = "generic";
       };
     };
   };

@@ -1,9 +1,11 @@
 {
+  pkgs,
   ...
 }:
 {
   programs.firefox = {
     enable = true;
+
     preferences = {
       "media.ffmpeg.vaapi.enabled" = true;
       "media.hardware-video-decoding.force-enabled" = true;
@@ -16,7 +18,23 @@
       "media.av1.enabled" = true;
 
       "media.ffvpx.enabled" = false;
+
+      # Отключаем встроенный MPRIS в Firefox, чтобы он не перебивал расширение
+      "media.hardwaremediakeys.enabled" = false;
     };
+
+    policies = {
+      ExtensionSettings = {
+        "plasma-browser-integration@kde.org" = {
+          install_url = "https://addons.mozilla.org/firefox/downloads/latest/plasma-integration/latest.xpi";
+          installation_mode = "force_installed";
+        };
+      };
+    };
+
+    nativeMessagingHosts.packages = [
+      pkgs.kdePackages.plasma-browser-integration
+    ];
   };
 
   environment = {
