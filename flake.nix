@@ -15,20 +15,12 @@
       url = "github:catppuccin/nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    zapret-discord-youtube = {
-      url = "github:kartavkun/zapret-discord-youtube";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     prismlauncher-cracked = {
       url = "github:Diegiwg/PrismLauncher-Cracked";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     agenix = {
       url = "github:ryantm/agenix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    strata = {
-      url = "github:lgse/strata";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     goodix-driver = {
@@ -43,10 +35,8 @@
       impermanence,
       disko,
       catppuccin,
-      zapret-discord-youtube,
       prismlauncher-cracked,
       agenix,
-      strata,
       goodix-driver,
       ...
     }:

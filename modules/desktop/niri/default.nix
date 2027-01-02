@@ -26,7 +26,7 @@
   config = {
     programs.niri = {
       enable = true;
-      useNautilus = false;
+      useNautilus = true;
     };
 
     environment = {
@@ -56,7 +56,7 @@
       accent = "lavender";
     };
 
-    dg.portal = {
+    xdg.portal = {
       enable = true;
       extraPortals = [
         pkgs.xdg-desktop-portal-generic

@@ -15,7 +15,6 @@ let
         }
         inputs.impermanence.nixosModules.impermanence
         inputs.disko.nixosModules.disko
-        inputs.zapret-discord-youtube.nixosModules.withTestTools
         inputs.agenix.nixosModules.default
         ./${name}
       ];

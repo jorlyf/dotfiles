@@ -5,7 +5,8 @@
   imports = [
     ./alacritty
     ./incy
-    ./strata
+    ./nautilus
+    # ./strata
     ./zed
     ./amnezia-vpn.nix
     # ./drafft-ink.nix
